@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fraudshield AI</title>
+    <link rel="stylesheet" href="popup.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="logo-container">
+                <i class="fas fa-shield-alt logo-icon"></i>
+                <h1 class="title" id="mainTitle">Fraudshield AI</h1>
+            </div>
+            <div class="tagline">Your AI-powered Cybersecurity Guardian</div>
+        </header>
+
+        <!-- Current Status Section -->
+        <div class="status-card" id="statusCard">
+            <div class="status-header">
+                <i class="fas fa-globe-asia status-icon"></i>
+                <h3>Current Website Status</h3>
+            </div>
+            <div class="status-content">
+                <div class="risk-meter">
+                    <div class="risk-level" id="riskLevel">Checking...</div>
+                    <div class="risk-bar">
+                        <div class="risk-fill" id="riskFill"></div>
+                    </div>
+                    <div class="risk-score" id="riskScore">0% Risk</div>
+                </div>
+                <div class="website-info">
+                    <p><i class="fas fa-link"></i> <span id="currentURL">Loading...</span></p>
+                    <p><i class="far fa-clock"></i> Last Scanned: <span id="lastScanned">Just now</span></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <i class="fas fa-shield-check stat-icon safe"></i>
+                <div class="stat-number" id="safeSites">0</div>
+                <div class="stat-label">Safe Sites</div>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-exclamation-triangle stat-icon warning"></i>
+                <div class="stat-number" id="warningSites">0</div>
+                <div class="stat-label">Warnings</div>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-skull-crossbones stat-icon danger"></i>
+                <div class="stat-number" id="dangerSites">0</div>
+                <div class="stat-label">Blocked</div>
+            </div>
+        </div>
+
+        <!-- Scan Details -->
+        <div class="details-card">
+            <h3><i class="fas fa-search"></i> Scan Details</h3>
+            <div class="detail-item">
+                <span>URL Safety:</span>
+                <span class="detail-value" id="urlSafety">Checking...</span>
+            </div>
+            <div class="detail-item">
+                <span>Content Analysis:</span>
+                <span class="detail-value" id="contentAnalysis">Checking...</span>
+            </div>
+            <div class="detail-item">
+                <span>Link Security:</span>
+                <span class="detail-value" id="linkSecurity">Checking...</span>
+            </div>
+            <div class="detail-item">
+                <span>Redirect Checks:</span>
+                <span class="detail-value" id="redirectChecks">Checking...</span>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+            <button id="scanBtn" class="btn scan-btn">
+                <i class="fas fa-sync-alt"></i> Rescan Page
+            </button>
+            <button id="blockBtn" class="btn block-btn">
+                <i class="fas fa-ban"></i> Block Site
+            </button>
+            <button id="reportBtn" class="btn report-btn">
+                <i class="fas fa-flag"></i> Report
+            </button>
+        </div>
+
+        <!-- Settings Section -->
+        <div class="settings-card">
+            <h3><i class="fas fa-cog"></i> Settings</h3>
+            <div class="setting-item">
+                <label class="switch">
+                    <input type="checkbox" id="autoScan" checked>
+                    <span class="slider"></span>
+                </label>
+                <span>Auto-scan websites</span>
+            </div>
+            <div class="setting-item">
+                <label class="switch">
+                    <input type="checkbox" id="showWarnings" checked>
+                    <span class="slider"></span>
+                </label>
+                <span>Show warning popups</span>
+            </div>
+            <div class="setting-item">
+                <label>Protection Level:</label>
+                <select id="protectionLevel">
+                    <option value="high">High (Maximum Security)</option>
+                    <option value="medium" selected>Medium (Balanced)</option>
+                    <option value="low">Low (Minimal)</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made in India with <i class="fas fa-heart"></i> for Cybersecurity</p>
+            <p class="version">Fraudshield AI v1.0</p>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
