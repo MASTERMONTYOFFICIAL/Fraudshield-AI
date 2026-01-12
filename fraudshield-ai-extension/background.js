@@ -1,5 +1,5 @@
 // VirusTotal API Key
-const VIRUSTOTAL_API_KEY = '0fe33222c6f562fd6c87d1ba0b1d8ffdb551a0ef5c316f6edbc850183735f392';
+const VIRUSTOTAL_API_KEY = 'ENTER YOUR API HERE';
 let scanHistory = {};
 let maliciousKeywords = [
   'login', 'password', 'verify', 'account', 'bank', 'credit', 'card',
